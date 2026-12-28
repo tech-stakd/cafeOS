@@ -1,0 +1,6 @@
+{
+  "name": "CafeOS — White-Label Cafe Ordering & Management Platform",
+  "description": "Multi-tenant white-label cafe ordering app, owner analytics dashboard, kitchen display system (KDS), and waiter delivery console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
